@@ -4,7 +4,7 @@
 
 ***
 ##
-*###定时生产打怪挑战
+* ###定时生产打怪挑战
 >方式采用trial_spanwer、effect_area_cloud、spreadplayer.........
 >重点研究trial_spawner的语法
 
