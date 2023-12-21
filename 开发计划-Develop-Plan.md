@@ -1,7 +1,11 @@
+## 增加英文语言
+> 以资源包的形式实现，预计 3.0 版本发布之时全部翻译完成
 ## 添加其他增加分数的方式
 * ### 定时生产打怪挑战
->方式采用trial_spanwer、effect_area_cloud、spreadplayer.........
->重点研究trial_spawner的语法
+> 方式采用trial_spanwer、effect_area_cloud、spreadplayer.........
+> 重点研究trial_spawner的语法
+
+***
 
 ## 已完成开发
 * ### 新增可重置的特殊进度（v2.0）
